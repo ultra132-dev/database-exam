@@ -1,0 +1,10 @@
+Write (✔) for true and (❌) for false, and correct the statement if it's false:
+
+1. A One-to-Many relationship requires an intermediate table.          Ans:(❌)
+
+2. A single table can have more than one foreign key.          Ans:(✔)
+
+3. When deleting a row in a parent table, the related table is not affected if ON
+DELETE CASCADE is set.          Ans:(❌)
+
+4. The function COUNT(*) is used to calculate the sum of numeric columns.      Ans:(❌)
